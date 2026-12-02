@@ -23,6 +23,7 @@ Legend: [x] included in the starter; [~] inventoried/planned; [ ] not yet ported
 - [ ] Friends, requests, blocks, chats, reports, social sparks.
 - [ ] AI companion and speech.
 - [ ] Admin tools and profile-upload review.
+- [x] Family feature explicitly excluded from the new version; legacy family routes are reference-only.
 - [ ] Telegram Stars subscriptions, invoice flow, pre-checkout, successful payments, cancellation, renewals.
 - [ ] Reminders, weekly scheduler, referrals and recurring jobs.
 - [ ] Full Mini App and all current API routes.
