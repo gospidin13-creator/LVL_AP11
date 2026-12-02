@@ -1,0 +1,19 @@
+{
+  "name": "fitbot-level-up-11",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "FitBot migration workspace for Telegram Serverless",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "check": "node scripts/check-serverless.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "tg:status": "tgcloud status",
+    "tg:diff": "tgcloud diff",
+    "tg:deploy": "npm run check && tgcloud push",
+    "tg:migrate:dry": "tgcloud migrate --dry-run"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.2.0"
+  }
+}

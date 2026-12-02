@@ -1,0 +1,5 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  // The legacy Mini App is not deployed until API parity is complete.
+  "static": false
+}
